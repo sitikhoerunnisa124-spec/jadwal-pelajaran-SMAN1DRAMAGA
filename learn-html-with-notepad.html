@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Sekolah Cendekia</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icon Library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Menggunakan font Inter sebagai default */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* light gray background */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation Bar -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="bg-blue-600 p-2 rounded-lg">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-school"><path d="M14 22v-4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v4"/><path d="M18 10v6"/><path d="M6 10v6"/><path d="M22 10V6c0-2.2-1.8-4-4-4H6C3.8 2 2 3.8 2 6v4"/><path d="M18 5c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1s.4-1 1-1h10c.6 0 1 .4 1 1Z"/><path d="m4 10 8 5 8-5"/><path d="M2 10h20"/></svg>
+                </div>
+                <h1 class="text-xl md:text-2xl font-bold text-gray-800">Portal Sekolah Cendekia</h1>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#pengumuman" class="text-gray-600 hover:text-blue-600 transition duration-300">Pengumuman</a>
+                <a href="#berita" class="text-gray-600 hover:text-blue-600 transition duration-300">Berita</a>
+                <a href="#agenda" class="text-gray-600 hover:text-blue-600 transition duration-300">Agenda</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-8">
+
+        <!-- Hero Section -->
+        <section class="bg-blue-600 text-white rounded-lg p-8 md:p-12 text-center mb-12 shadow-lg">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Selamat Datang di Portal Informasi Sekolah</h2>
+            <p class="text-lg md:text-xl text-blue-100">Pusat informasi terpadu untuk seluruh warga Sekolah Cendekia.</p>
+        </section>
+
+        <!-- Pengumuman Resmi Section -->
+        <section id="pengumuman" class="mb-12">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                <i data-lucide="megaphone" class="mr-3 text-blue-600"></i>
+                Pengumuman Resmi
+            </h3>
+            <div class="space-y-4">
+                <!-- Pengumuman 1 -->
+                <div class="bg-yellow-100 border-l-4 border-yellow-500 text-yellow-800 p-4 rounded-r-lg shadow-sm" role="alert">
+                    <p class="font-bold">Jadwal Penilaian Akhir Semester (PAS) Ganjil</p>
+                    <p>Penilaian Akhir Semester Ganjil akan dilaksanakan mulai tanggal 2 - 9 Desember 2025. Siswa diharapkan mempersiapkan diri dengan baik. Jadwal detail dapat diunduh di website sekolah.</p>
+                </div>
+                <!-- Pengumuman 2 -->
+                <div class="bg-blue-100 border-l-4 border-blue-500 text-blue-800 p-4 rounded-r-lg shadow-sm" role="alert">
+                    <p class="font-bold">Libur Sekolah Peringatan Maulid Nabi Muhammad SAW</p>
+                    <p>Diberitahukan kepada seluruh warga sekolah bahwa kegiatan belajar mengajar akan diliburkan pada hari Jumat, 26 September 2025. Kegiatan sekolah akan aktif kembali pada hari Senin, 29 September 2025.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Berita & Agenda Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+            
+            <!-- Berita Sekolah Section -->
+            <section id="berita" class="lg:col-span-2">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i data-lucide="newspaper" class="mr-3 text-blue-600"></i>
+                    Berita Sekolah
+                </h3>
+                <div class="space-y-8">
+                    <!-- Berita Card 1 -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                        <img src="https://placehold.co/800x400/3B82F6/FFFFFF?text=Prestasi+Siswa" alt="Gambar berita prestasi siswa" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-sm text-gray-500">22 September 2025</span>
+                            <h4 class="text-xl font-semibold text-gray-900 mt-2 mb-2">Tim Robotik Sekolah Cendekia Raih Juara 1 Tingkat Nasional</h4>
+                            <p class="text-gray-700">Tim robotik kebanggaan kita berhasil meraih medali emas dalam kompetisi robotika nasional yang diselenggarakan di Jakarta. Prestasi ini merupakan buah dari kerja keras dan dedikasi seluruh anggota tim dan pembimbing.</p>
+                            <a href="#" class="inline-block mt-4 text-blue-600 font-semibold hover:underline">Baca Selengkapnya &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Berita Card 2 -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                         <img src="https://placehold.co/800x400/10B981/FFFFFF?text=Kegiatan+Sekolah" alt="Gambar kegiatan sekolah" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-sm text-gray-500">18 September 2025</span>
+                            <h4 class="text-xl font-semibold text-gray-900 mt-2 mb-2">Peringatan Hari Lingkungan Hidup: Aksi Tanam 1000 Pohon</h4>
+                            <p class="text-gray-700">Dalam rangka memperingati Hari Lingkungan Hidup, seluruh siswa dan guru berpartisipasi dalam kegiatan penanaman 1000 pohon di area sekitar sekolah. Kegiatan ini bertujuan untuk meningkatkan kesadaran akan pentingnya menjaga kelestarian alam.</p>
+                             <a href="#" class="inline-block mt-4 text-blue-600 font-semibold hover:underline">Baca Selengkapnya &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Agenda Kegiatan Section -->
+            <section id="agenda" class="lg:col-span-1">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i data-lucide="calendar-days" class="mr-3 text-blue-600"></i>
+                    Agenda Terdekat
+                </h3>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <ul class="space-y-6">
+                        <!-- Agenda Item 1 -->
+                        <li class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 text-center bg-blue-100 text-blue-700 font-bold p-3 rounded-md">
+                                <span class="block text-2xl">15</span>
+                                <span class="block text-xs uppercase">OKT</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">Rapat Orang Tua Murid Kelas XII</h5>
+                                <p class="text-sm text-gray-600">
+                                    <i data-lucide="map-pin" class="inline-block w-4 h-4 mr-1"></i> Aula Utama
+                                </p>
+                                <p class="text-sm text-gray-600">
+                                    <i data-lucide="clock" class="inline-block w-4 h-4 mr-1"></i> 09:00 - 11:00 WIB
+                                </p>
+                            </div>
+                        </li>
+                        <!-- Agenda Item 2 -->
+                         <li class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 text-center bg-green-100 text-green-700 font-bold p-3 rounded-md">
+                                <span class="block text-2xl">28</span>
+                                <span class="block text-xs uppercase">OKT</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">Upacara Peringatan Sumpah Pemuda</h5>
+                                <p class="text-sm text-gray-600">
+                                    <i data-lucide="map-pin" class="inline-block w-4 h-4 mr-1"></i> Lapangan Sekolah
+                                </p>
+                                <p class="text-sm text-gray-600">
+                                    <i data-lucide="clock" class="inline-block w-4 h-4 mr-1"></i> 07:00 WIB
+                                </p>
+                            </div>
+                        </li>
+                        <!-- Agenda Item 3 -->
+                         <li class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 text-center bg-purple-100 text-purple-700 font-bold p-3 rounded-md">
+                                <span class="block text-2xl">10</span>
+                                <span class="block text-xs uppercase">NOV</span>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-800">Pentas Seni Hari Pahlawan</h5>
+                                 <p class="text-sm text-gray-600">
+                                    <i data-lucide="map-pin" class="inline-block w-4 h-4 mr-1"></i> Gedung Kesenian
+                                </p>
+                                <p class="text-sm text-gray-600">
+                                    <i data-lucide="clock" class="inline-block w-4 h-4 mr-1"></i> 13:00 WIB - Selesai
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white mt-12">
+        <div class="container mx-auto px-6 py-4 text-center">
+            <p>&copy; 2025 Sekolah Cendekia. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Inisialisasi library ikon Lucide
+        lucide.createIcons();
+    </script>
+</body>
+</html>
